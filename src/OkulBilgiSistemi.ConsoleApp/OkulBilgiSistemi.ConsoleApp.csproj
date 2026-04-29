@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>OkulBilgiSistemi.ConsoleApp</RootNamespace>
+    <AssemblyName>OkulBilgiSistemi.ConsoleApp</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OkulBilgiSistemi.Data\OkulBilgiSistemi.Data.csproj" />
+  </ItemGroup>
+</Project>

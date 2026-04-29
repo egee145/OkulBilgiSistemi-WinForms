@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>OkulBilgiSistemi.Data</RootNamespace>
+    <AssemblyName>OkulBilgiSistemi.Data</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EntityFramework" Version="6.4.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="ModelFirst\OkulModel.csdl" LogicalName="OkulModel.csdl" />
+    <EmbeddedResource Include="ModelFirst\OkulModel.ssdl" LogicalName="OkulModel.ssdl" />
+    <EmbeddedResource Include="ModelFirst\OkulModel.msl" LogicalName="OkulModel.msl" />
+    <None Include="ModelFirst\OkulModel.edmx" />
+  </ItemGroup>
+</Project>

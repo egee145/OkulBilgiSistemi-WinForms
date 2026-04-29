@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{67AF7449-FCC9-4984-9370-FA75421E13F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkulBilgiSistemi.Data", "src\OkulBilgiSistemi.Data\OkulBilgiSistemi.Data.csproj", "{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OkulBilgiSistemi.ConsoleApp", "src\OkulBilgiSistemi.ConsoleApp\OkulBilgiSistemi.ConsoleApp.csproj", "{71079921-8A8F-4F8E-804D-B3985A1F4DC7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71079921-8A8F-4F8E-804D-B3985A1F4DC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71079921-8A8F-4F8E-804D-B3985A1F4DC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71079921-8A8F-4F8E-804D-B3985A1F4DC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71079921-8A8F-4F8E-804D-B3985A1F4DC7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BAA913CE-A1F1-4D5B-A905-CF2600AA7DBE} = {67AF7449-FCC9-4984-9370-FA75421E13F3}
+		{71079921-8A8F-4F8E-804D-B3985A1F4DC7} = {67AF7449-FCC9-4984-9370-FA75421E13F3}
+	EndGlobalSection
+EndGlobal

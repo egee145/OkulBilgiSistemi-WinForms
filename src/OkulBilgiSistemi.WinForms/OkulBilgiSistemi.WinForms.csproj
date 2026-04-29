@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>OkulBilgiSistemi.WinForms</RootNamespace>
+    <AssemblyName>OkulBilgiSistemi.WinForms</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OkulBilgiSistemi.Data\OkulBilgiSistemi.Data.csproj" />
+  </ItemGroup>
+</Project>
